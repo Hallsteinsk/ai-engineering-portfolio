@@ -1,0 +1,25 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Private data, artifacts and large models
+data/private/
+models/
+*.gguf
+*.safetensors
+*.sqlite3
